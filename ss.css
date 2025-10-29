@@ -1,0 +1,140 @@
+*{
+   margin: 0;
+   padding: 0;
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.navbar{
+   display: flex;
+   justify-content: space-between;
+   padding: 30px;
+   background-color: rgb(11, 226, 11);
+   color: #fff;
+   height:20px;
+}
+.right-bar{
+   display: flex;
+   align-items: center;
+   gap: 20px;  
+}
+.right-bar button{
+   border-radius: 50px;
+   border: 0dvh;
+   width: 65px;
+   height: 30px;
+   background-color: transparent;
+   color:#fff;
+}
+.right-bar button:hover{
+   background-color: rgb(212, 40, 10);
+    
+}
+
+.left-bar{
+   display: flex;
+   gap: 20px;
+   list-style: none;
+   color: #fff;
+  
+}
+.k-2{
+   background-color: rgb(11, 226, 11);
+   border-radius: 50px;
+   width: 20px;}
+
+
+
+.language-profile{
+   width: 80px;
+   height: 70px;
+   box-shadow: 50px;
+   background-color: none; 
+   border-radius: 50px;
+}
+.language-profile:hover{
+   cursor: zoom-in;
+}
+.input-group{
+   display: grid;
+   justify-content: center;
+   align-items: center;
+   height: 400px;
+   padding-left: 20px;
+   background-image: url(https://images.unsplash.com/photo-1560493676-04071c5f467b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YWdyaWN1bHR1cmV8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=800);
+}
+.text-wrap{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   border-radius: 50px;
+}
+.text-2{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   color: gold;
+}
+.kl{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   text-indent: bolder;
+   background-color: green;
+}
+.text-1{
+   display: flex;
+   justify-content: center;
+   text-decoration: underline ;
+   text-indent: 50px;
+   
+   color: darkgreen;
+}
+.t-3{
+    color: rgb(20, 250, 89);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: c;
+}
+.btn-link{
+   border-radius: 50px;
+   padding: 5px 10px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.farm{
+   display: grid;
+   justify-content: center;
+   align-items: center;
+   padding: 30px 20px;
+
+}
+.play{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   border-radius: 50px;
+   padding-top: 20px;
+}
+
+@media(max-width:600px){
+   .navbar{
+      width: 590px;
+      
+   }
+   .input-group{
+      display: grid;
+      width: 630px;
+      text-align: center;
+      box-sizing: content-box;
+   }
+   .farm{
+      padding-right: 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 125%;
+   }
+}
